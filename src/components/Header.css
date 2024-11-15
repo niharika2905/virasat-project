@@ -1,0 +1,113 @@
+/* Ensure body and html span the full height */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #183533; /* Set background same as header */
+  color: #fff;
+  font-family: 'Arial', sans-serif; /* Or any other font you prefer */
+}
+
+/* Ensure the header-container fills the entire viewport */
+.header-container {
+  width: 100%;
+  background-color: #183533; /* Keep the header background color same */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header styles */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 1200px;
+  padding: 10px 0px;
+}
+
+.logo {
+  display: flex;
+  color: #ffffff;
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.8em;
+  font-weight: bold;
+  text-decoration: none;
+  margin-right: auto;
+}
+
+.logo img {
+  width: 50px;
+  height: auto;
+  margin-right: 10px;
+  margin-left: 5px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  position: relative;
+  flex-grow: 1;
+  max-width: 580px;
+  margin-left: 50px;
+  margin-right: 180px;
+}
+
+.search-bar input[type="text"] {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px;
+  width: 100%;
+  font-size: 14px;
+  background-color: #fff;
+  color: #333;
+  text-align: left;
+}
+
+.search-bar button {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  color: #333;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #ffffff;
+  font-size: 1.5em;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.9em;
+  font-weight: 500;
+  color: #ffffff;
+  gap: 20px;
+  padding: 10px 0;
+  width: 100%;
+  margin-top: 5px;
+  border-top: 0.8px solid #ffffff;
+  border-bottom: 0.8px solid #ffffff;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #f9a825;
+}
+
